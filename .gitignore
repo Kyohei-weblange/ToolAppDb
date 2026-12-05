@@ -1,6 +1,5 @@
-gin/
+bin/
 obj/
 .vscode/
 *.user
 *.db
-
